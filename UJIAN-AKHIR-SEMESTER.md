@@ -4,6 +4,8 @@ Visualisasi data merupakan representasi visual dan teknik interaksi dengan meman
 
 ![1](https://user-images.githubusercontent.com/56033563/88065424-c5114e00-cb96-11ea-8351-d928c8b223f7.PNG)
 
+![2](https://user-images.githubusercontent.com/56033563/88065550-f12ccf00-cb96-11ea-964d-57cc43194ea6.PNG)
+
 Untuk Apa Visualisasi Data? Manfaat dari visualisasi data diantaranya adalah:
 * Memudahkan pengguna melihat, menjelajahi, dan memahami sejumlah informasi sekaligus.
 * Membantu pengguna untuk memperoleh pengetahuan baru tentang sebuah proses.
